@@ -67,6 +67,8 @@ flowchart LR
   <img src="author.svg" width="100%" alt="Designed and built by Orkun KARAKUŞ">
 </a>
 
+<br/>
+
 <p>
   <a href="https://orkunkarakus.com"><img src="https://img.shields.io/badge/🌍_orkunkarakus.com-3DD6A3?style=for-the-badge" alt="orkunkarakus.com"></a>
 </p>
