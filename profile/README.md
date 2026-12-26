@@ -40,8 +40,7 @@ flowchart LR
     U["🔋 UPS via NUT"] --> C
     C --> M["📱 Mobile app"]
     C --> W["🖥️ Admin page"]
-    C -. "encrypted push" .-> R["📡 Relay"]
-    R -.-> M
+    C -. "encrypted push" .-> M
 ```
 
 ## 📦 Repositories
@@ -54,7 +53,6 @@ flowchart LR
 | 🗄️ [agent truenas](https://github.com/patrolon/patrolon-agent-truenas) | Reads TrueNAS pools and disks |
 | 📱 [mobile](https://github.com/patrolon/patrolon-mobile) | The app with your widgets |
 | 🖥️ [admin](https://github.com/patrolon/patrolon-admin) | Pair devices and manage connections |
-| 📡 [relay](https://github.com/patrolon/patrolon-relay) | Delivers end to end encrypted push |
 | 📜 [protocol](https://github.com/patrolon/patrolon-protocol) | The shared contract |
 
 <br>
