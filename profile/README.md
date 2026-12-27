@@ -56,6 +56,8 @@ flowchart LR
 
 Core, the admin page, the agents and the Docker proxy are AGPL-3.0-or-later, the protocol is Apache-2.0. The mobile app and the push relay (coming soon) are closed source.
 
+The "Patrolon" name and logo belong to Orkun KARAKUŞ. Derived products must use a different name and logo.
+
 <br>
 
 ## 👨‍💻 Author
