@@ -11,7 +11,6 @@
 <p>
   <a href="https://patrolon.dev"><img src="https://img.shields.io/badge/🌐_patrolon.dev-3DD6A3?style=for-the-badge" alt="patrolon.dev"></a>
   <img src="https://img.shields.io/badge/self_hosted-0B0F14?style=for-the-badge" alt="self hosted">
-  <img src="https://img.shields.io/badge/open_source-0B0F14?style=for-the-badge" alt="open source">
   <img src="https://img.shields.io/badge/read_only_by_design-0B0F14?style=for-the-badge" alt="read only by design">
 </p>
 
@@ -51,9 +50,11 @@ flowchart LR
 | 🐧 [agent linux](https://github.com/patrolon/patrolon-agent-linux) | Reads your Linux machines |
 | 🛡️ [dockerproxy](https://github.com/patrolon/patrolon-dockerproxy) | Read only gate in front of the Docker socket |
 | 🗄️ [agent truenas](https://github.com/patrolon/patrolon-agent-truenas) | Reads TrueNAS pools and disks |
-| 📱 [mobile](https://github.com/patrolon/patrolon-mobile) | The app with your widgets |
+| 📱 mobile | The app with your widgets. Closed source |
 | 🖥️ [admin](https://github.com/patrolon/patrolon-admin) | Pair devices and manage connections |
 | 📜 [protocol](https://github.com/patrolon/patrolon-protocol) | The shared contract |
+
+Core, the admin page, the agents and the Docker proxy are AGPL-3.0-or-later, the protocol is Apache-2.0. The mobile app and the push relay (coming soon) are closed source.
 
 <br>
 
