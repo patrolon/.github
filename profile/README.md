@@ -22,39 +22,22 @@
 
 | | |
 |---|---|
-| 📱 **Your homelab in your pocket** | Arrange widgets into your own dashboard: health rings, availability, containers, disks, UPS and more |
-| 🚨 **Know before your family does** | Incidents open and close on their own and reach you through ntfy, webhook, Telegram or native push |
-| 🔒 **Watch only** | No start, stop, restart or deploy. The Docker socket sits behind a read only proxy |
+| 📱 **Your homelab in your pocket** | Arrange widgets into your own dashboard and see everything at a glance |
+| 🚨 **Know before your family does** | Incidents open and close on their own and come to you |
+| 🔒 **Watch only** | It observes your services and never controls them |
 | 🏠 **Yours** | Runs on your own hardware. No account, no cloud dashboard, your data stays with you |
-| 🔐 **Paired, not logged in** | Scan a QR code. Each phone gets its own key and can be revoked at any time |
-| 🔋 **Power aware** | Battery, load, runtime and voltage from any UPS that speaks NUT |
 
-## 🧭 How it fits together
+## 🧭 Explore
 
-```mermaid
-flowchart LR
-    A["🐧 Agent"] --> C["🧠 Core"]
-    D["🛡️ Docker proxy"] --> A
-    T["🗄️ TrueNAS agent"] --> C
-    U["🔋 UPS via NUT"] --> C
-    C --> M["📱 Mobile app"]
-    C --> W["🖥️ Admin page"]
-    C -. "encrypted push" .-> M
-```
+Supported integrations, installation and everything new live on the website, so you always see the current picture:
 
-## 📦 Repositories
+### 👉 [patrolon.dev](https://patrolon.dev)
 
-| Repository | What it is |
-|---|---|
-| 🧠 [core](https://github.com/patrolon/patrolon-core) | The server: collects, evaluates, notifies |
-| 🐧 [agent linux](https://github.com/patrolon/patrolon-agent-linux) | Reads your Linux machines |
-| 🛡️ [dockerproxy](https://github.com/patrolon/patrolon-dockerproxy) | Read only gate in front of the Docker socket |
-| 🗄️ [agent truenas](https://github.com/patrolon/patrolon-agent-truenas) | Reads TrueNAS pools and disks |
-| 📱 mobile | The app with your widgets. Closed source |
-| 🖥️ [admin](https://github.com/patrolon/patrolon-admin) | Pair devices and manage connections |
-| 📜 [protocol](https://github.com/patrolon/patrolon-protocol) | The shared contract |
+📖 [Documentation](https://patrolon.dev/docs/en/) · 🔌 [Integrations](https://patrolon.dev/docs/en/integrations/) · 📦 [Source code](https://github.com/orgs/patrolon/repositories)
 
-Core, the admin page, the agents and the Docker proxy are AGPL-3.0-or-later, the protocol is Apache-2.0. The mobile app and the push relay (coming soon) are closed source.
+## ⚖️ Licences
+
+The server side components are AGPL-3.0-or-later and the protocol is Apache-2.0. The mobile app and the push relay are closed source. Each repository states its own licence.
 
 The "Patrolon" name and logo belong to Orkun KARAKUŞ. Derived products must use a different name and logo.
 
