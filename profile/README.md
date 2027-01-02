@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/read_only_by_design-0B0F14?style=for-the-badge" alt="read only by design">
 </p>
 
-<img src="panel.png" width="260" alt="Patrolon dashboard">&nbsp;&nbsp;&nbsp;<img src="ups.png" width="260" alt="Patrolon UPS details">
+<img src="panel.png" width="250" alt="Patrolon dashboard">&nbsp;&nbsp;<img src="catalog.png" width="250" alt="Patrolon app catalog">&nbsp;&nbsp;<img src="ups.png" width="250" alt="Patrolon UPS details">
 
 </div>
 
